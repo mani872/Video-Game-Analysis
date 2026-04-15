@@ -1,0 +1,39 @@
+1. Genre Dominance
+
+Action genre generates the highest global sales, indicating strong player preference for fast-paced and engaging gameplay experiences.
+
+2. Regional Sales Trend
+
+North America contributes the largest share of game sales, followed by Europe, while Japan shows comparatively lower but niche-specific demand.
+
+3. Platform & Market Behavior
+
+Certain platforms dominate specific regions, suggesting that platform popularity is region-dependent and impacts overall sales performance.
+
+4. Rating vs Sales Relationship
+
+There is a moderate positive correlation between user ratings and global sales, indicating that better-rated games tend to perform better commercially.
+
+5. Exception Cases
+
+Some games achieve high sales despite average ratings, showing that factors like marketing, brand value, and franchise popularity also influence success.
+
+6. Sales Trend Over Time
+
+Game sales show a steady rise over the years, followed by fluctuations, reflecting industry growth and market saturation phases.
+
+7. Wishlist Impact
+
+Games with higher wishlist counts tend to have higher sales, suggesting that pre-release interest is a strong indicator of market performance.
+
+8. Genre Engagement vs Sales
+
+Some genres show high user engagement (plays/wishlist) but relatively lower sales, indicating untapped monetization opportunities.
+
+9. Consumer Behavior Insight
+
+Players are more likely to engage with games that have strong reviews and visibility, highlighting the importance of user perception.
+
+10. Market Opportunity
+
+Genres with moderate competition but growing engagement present opportunities for developers to target less saturated markets.

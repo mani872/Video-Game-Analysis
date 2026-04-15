@@ -1,0 +1,124 @@
+TITLE
+
+Video Game Sales and Engagement Analysis
+
+
+ABSTRACT
+
+This project focuses on analyzing video game sales and user engagement data to uncover patterns in game popularity, user behavior, and market trends. By combining engagement metrics such as ratings, wishlist, and plays with regional sales data, the project provides insights into how different factors influence game success. The analysis is performed using Python for data preprocessing, SQLite for database management, and Power BI for visualization. The results help in understanding consumer preferences and support data-driven decision-making for developers and marketers.
+
+
+
+EXISTING SYSTEM
+
+The current system relies on fragmented data sources and manual analysis, making it difficult to identify meaningful patterns in video game sales and engagement. There is limited integration between user behavior data and sales performance, which restricts the ability to make informed decisions. Additionally, traditional analysis methods lack interactivity and real-time insights.
+
+
+
+PROPOSED SYSTEM
+
+The proposed system integrates multiple datasets to provide a unified view of video game performance. By using data cleaning, merging techniques, and visualization tools, the system enables comprehensive analysis of sales and engagement metrics. Interactive dashboards are developed to allow users to explore trends, compare genres, and evaluate performance across regions.
+
+
+
+SYSTEM REQUIREMENTS
+
+Hardware Requirements:
+
+* Computer/Laptop with minimum 8GB RAM
+
+ Software Requirements:
+
+* Python (Pandas, NumPy)
+* SQLite
+* Microsoft Power BI Desktop
+
+
+
+ METHODOLOGY
+
+1. Data Collection
+   Two datasets were used: game engagement data and video game sales data.
+
+2. Data Cleaning
+   Missing values were handled, duplicates were removed, and text fields were standardized using Python.
+
+3. Data Integration
+   The datasets were merged based on game titles to create a unified dataset.
+
+4. Database Storage
+   The cleaned dataset was stored in SQLite for structured access.
+
+5. Data Visualization
+   Power BI was used to create interactive dashboards including bar charts, line charts, scatter plots, and KPI indicators.
+
+
+
+DATASET DESCRIPTION
+
+ Dataset 1: games.csv
+
+* Title
+* Rating
+* Genres
+* Plays
+* Wishlist
+* Backlogs
+* Team
+
+ Dataset 2: vgsales.csv
+
+* Name
+* Platform
+* Year
+* Genre
+* Publisher
+* Regional Sales (NA, EU, JP, Others)
+* Global Sales
+
+
+ EXPLORATORY DATA ANALYSIS (EDA)
+
+The analysis focused on:
+
+* Identifying top-performing genres
+* Understanding regional sales distribution
+* Analyzing trends in game releases and sales
+* Studying the relationship between ratings and sales
+* Evaluating user engagement metrics such as wishlist and plays
+
+
+INSIGHTS AND FINDINGS
+
+1. Action genre generates the highest global sales, indicating strong player preference.
+2. North America contributes the largest share of video game sales.
+3. There is a moderate positive relationship between ratings and global sales.
+4. Some games achieve high sales despite average ratings due to brand value.
+5. Games with higher wishlist counts tend to perform better in the market.
+6. Sales trends show growth over time with some fluctuations.
+7. Certain genres show high engagement but relatively lower sales.
+8. User behavior indicates that reviews and visibility influence game success.
+
+
+
+ BUSINESS IMPLICATIONS
+
+* Developers should focus on high-performing genres like Action and Sports.
+* Marketing strategies should target high-revenue regions such as North America and Europe.
+* Wishlist data can be used for demand forecasting and pre-release planning.
+* Identifying underperforming genres can help explore new market opportunities.
+
+ CONCLUSION
+
+This project successfully demonstrates how data analysis can provide valuable insights into the video game industry. By integrating sales and engagement data, the study highlights key factors influencing game performance. The use of visualization tools enhances understanding and supports better decision-making. Future improvements can include real-time data integration and advanced predictive models.
+
+
+
+ FUTURE WORK (OPTIONAL BUT STRONG)
+
+* Implement machine learning models for sales prediction
+* Add real-time data updates
+* Enhance dashboard with more interactive features
+* Include player demographic analysis
+
+
